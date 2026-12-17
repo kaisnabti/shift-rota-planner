@@ -1,0 +1,10 @@
+name,roles,max_hours,hourly_rate,available
+Amira,bar;floor,30,13.50,mon 16:00-23:59;tue 16:00-23:59;thu 16:00-23:59;fri 16:00-23:59;sat 10:00-23:59
+Ben,floor,20,12.71,fri 17:00-23:59;sat 10:00-23:59;sun 10:00-22:00
+Chloe,bar;supervisor,40,15.00,wed 10:00-23:59;thu 10:00-23:59;fri 10:00-23:59;sat 10:00-23:59;sun 10:00-23:59
+Dev,kitchen,40,14.00,tue 10:00-23:59;wed 10:00-23:59;thu 10:00-23:59;fri 10:00-23:59;sat 10:00-23:59
+Ella,floor;bar,16,12.71,sat 10:00-18:00;sun 10:00-18:00
+Farid,kitchen;floor,35,13.00,mon 10:00-23:00;tue 10:00-23:00;fri 10:00-23:59;sat 10:00-23:59;sun 10:00-22:00
+Grace,supervisor;floor,40,15.50,mon 10:00-23:59;tue 10:00-23:59;wed 10:00-23:59;fri 16:00-23:59;sat 16:00-23:59
+Hugo,floor,24,12.71,thu 17:00-23:59;fri 17:00-23:59;sat 17:00-23:59;sun 10:00-22:00
+Isla,kitchen;bar,20,13.00,fri 17:00-23:59;sat 10:00-23:59;sun 10:00-18:00
